@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Work\\HindiHandwritingApp\\backend\\Everything About Technical\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5BF74134-2A4B-49F6-AFC1-2F4D21139D57}|Everything About Technical\\Everything About Technical.csproj|d:\\work\\hindihandwritingapp\\backend\\everything about technical\\everything about technical\\abstraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BF74134-2A4B-49F6-AFC1-2F4D21139D57}|Everything About Technical\\Everything About Technical.csproj|solutionrelative:everything about technical\\abstraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BF74134-2A4B-49F6-AFC1-2F4D21139D57}|Everything About Technical\\Everything About Technical.csproj|D:\\Work\\HindiHandwritingApp\\backend\\Everything About Technical\\everything about technical\\compiletimepolymorphism.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BF74134-2A4B-49F6-AFC1-2F4D21139D57}|Everything About Technical\\Everything About Technical.csproj|solutionrelative:everything about technical\\compiletimepolymorphism.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BF74134-2A4B-49F6-AFC1-2F4D21139D57}|Everything About Technical\\Everything About Technical.csproj|D:\\Work\\HindiHandwritingApp\\backend\\Everything About Technical\\everything about technical\\encapsulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BF74134-2A4B-49F6-AFC1-2F4D21139D57}|Everything About Technical\\Everything About Technical.csproj|solutionrelative:everything about technical\\encapsulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BF74134-2A4B-49F6-AFC1-2F4D21139D57}|Everything About Technical\\Everything About Technical.csproj|D:\\Work\\HindiHandwritingApp\\backend\\Everything About Technical\\everything about technical\\inheritance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BF74134-2A4B-49F6-AFC1-2F4D21139D57}|Everything About Technical\\Everything About Technical.csproj|solutionrelative:everything about technical\\inheritance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BF74134-2A4B-49F6-AFC1-2F4D21139D57}|Everything About Technical\\Everything About Technical.csproj|D:\\Work\\HindiHandwritingApp\\backend\\Everything About Technical\\everything about technical\\runtimepolymorphism.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BF74134-2A4B-49F6-AFC1-2F4D21139D57}|Everything About Technical\\Everything About Technical.csproj|solutionrelative:everything about technical\\runtimepolymorphism.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Abstraction.cs",
+              "DocumentMoniker": "D:\\Work\\HindiHandwritingApp\\backend\\Everything About Technical\\Everything About Technical\\Abstraction.cs",
+              "RelativeDocumentMoniker": "Everything About Technical\\Abstraction.cs",
+              "ToolTip": "D:\\Work\\HindiHandwritingApp\\backend\\Everything About Technical\\Everything About Technical\\Abstraction.cs",
+              "RelativeToolTip": "Everything About Technical\\Abstraction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T16:22:11.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RunTimePolymorphism.cs",
+              "DocumentMoniker": "D:\\Work\\HindiHandwritingApp\\backend\\Everything About Technical\\Everything About Technical\\RunTimePolymorphism.cs",
+              "RelativeDocumentMoniker": "Everything About Technical\\RunTimePolymorphism.cs",
+              "ToolTip": "D:\\Work\\HindiHandwritingApp\\backend\\Everything About Technical\\Everything About Technical\\RunTimePolymorphism.cs",
+              "RelativeToolTip": "Everything About Technical\\RunTimePolymorphism.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T16:24:35.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CompileTimePolymorphism.cs",
+              "DocumentMoniker": "D:\\Work\\HindiHandwritingApp\\backend\\Everything About Technical\\Everything About Technical\\CompileTimePolymorphism.cs",
+              "RelativeDocumentMoniker": "Everything About Technical\\CompileTimePolymorphism.cs",
+              "ToolTip": "D:\\Work\\HindiHandwritingApp\\backend\\Everything About Technical\\Everything About Technical\\CompileTimePolymorphism.cs",
+              "RelativeToolTip": "Everything About Technical\\CompileTimePolymorphism.cs",
+              "ViewState": "AgIAABkAAAAgmZmZmZkjwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T16:23:49.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Inheritance.cs",
+              "DocumentMoniker": "D:\\Work\\HindiHandwritingApp\\backend\\Everything About Technical\\Everything About Technical\\Inheritance.cs",
+              "RelativeDocumentMoniker": "Everything About Technical\\Inheritance.cs",
+              "ToolTip": "D:\\Work\\HindiHandwritingApp\\backend\\Everything About Technical\\Everything About Technical\\Inheritance.cs",
+              "RelativeToolTip": "Everything About Technical\\Inheritance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T16:22:58.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Encapsulation.cs",
+              "DocumentMoniker": "D:\\Work\\HindiHandwritingApp\\backend\\Everything About Technical\\Everything About Technical\\Encapsulation.cs",
+              "RelativeDocumentMoniker": "Everything About Technical\\Encapsulation.cs",
+              "ToolTip": "D:\\Work\\HindiHandwritingApp\\backend\\Everything About Technical\\Everything About Technical\\Encapsulation.cs",
+              "RelativeToolTip": "Everything About Technical\\Encapsulation.cs",
+              "ViewState": "AgIAABoAAACAyczMzMwUwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T16:21:21.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+D:\Work\HindiHandwritingApp\backend\Everything About Technical\Everything About Technical\bin\Debug\Everything About Technical.exe.config
+D:\Work\HindiHandwritingApp\backend\Everything About Technical\Everything About Technical\bin\Debug\Everything About Technical.exe
+D:\Work\HindiHandwritingApp\backend\Everything About Technical\Everything About Technical\bin\Debug\Everything About Technical.pdb
+D:\Work\HindiHandwritingApp\backend\Everything About Technical\Everything About Technical\obj\Debug\Everything About Technical.csproj.AssemblyReference.cache
+D:\Work\HindiHandwritingApp\backend\Everything About Technical\Everything About Technical\obj\Debug\Everything About Technical.csproj.CoreCompileInputs.cache
+D:\Work\HindiHandwritingApp\backend\Everything About Technical\Everything About Technical\obj\Debug\Everything About Technical.exe
+D:\Work\HindiHandwritingApp\backend\Everything About Technical\Everything About Technical\obj\Debug\Everything About Technical.pdb
